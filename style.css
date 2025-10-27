@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Iceberg&family=Smooch+Sans:wght@100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /*Definir como vai ser escrita a largura e a altura dos elementos*/
+}
+
+body {
+    background-color: #FFFAEC;
+    color: #3D3D3D;
+    font-family: "Iceberg", serif;
+    font-weight: 400;
+}
+
+header {
+    padding: 2rem;  /*Rem é uma unidade de medida relativa. Exemplo: Dependendo do aparelho que a pessoa esta acessando o site, tamanho da fonte do proprio aparelho o site vai se "encaixar" no padrão do usuario*/
+    background-color: #F5ECD5;
+    text-align: center;
+}
+
+main {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem; /*Usamos para definir o espaçamentos dos elementos filhos*/
+}
+
+ section {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+ }
+
+ h3 {
+    color: #578E7E;
+    font-size: 1.5rem;
+ }
+
+ input[type="radio"], input[type="checkbox"] {
+    accent-color: #3D3D3D;
+ }
+
+ input[type="text"] {
+    width: 100%;
+    padding: 0.6rem;
+    border: 2px solid #578E7E;
+    outline: none; /*Server para retirar o circulo preto que fica quando vc clica para digitar na parte de texto */
+    border-radius: 70px;
+    background-color: transparent;
+ }
+
+ input::placeholder {   /*para estilizar pseudoelemento*/
+    color: #578E7E;
+ }
